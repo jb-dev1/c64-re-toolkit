@@ -1,0 +1,21 @@
+# A palette for c64re.pictures and c64re.png: rough colours chosen by hand for the examples, not measured from any
+# machine. For true colours, use the .vpl file of your own VICE, which has this same form.
+#
+# 16 lines, one for each colour number from 0 to 15, each with red, green and blue in hexadecimal from 00 to ff.
+# Lines that begin with # are left out, and so is anything after the third number.
+00 00 00    0 black
+ff ff ff    1 white
+99 33 22    2 red
+66 cc bb    3 cyan
+99 33 99    4 purple
+55 aa 44    5 green
+33 22 99    6 blue
+dd dd 77    7 yellow
+99 55 22    8 orange
+55 33 00    9 brown
+cc 66 55   10 light red
+44 44 44   11 dark grey
+77 77 77   12 grey
+99 ee 88   13 light green
+77 66 dd   14 light blue
+aa aa aa   15 light grey

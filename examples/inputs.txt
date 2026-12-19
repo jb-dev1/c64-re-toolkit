@@ -1,0 +1,46 @@
+# An input script for c64re.inputs: what happens at which frame. Everything after "#" is a comment.
+# It lists the directory of the made-up disk that "python3 -m c64re.testdisk example.g64" writes.
+c64re-inputs 1
+model ntsc                          # or pal
+start power-on                      # or: start snapshot, and its sha256
+
+# A name for each disk, and the sha256 of its file
+disk example f341a04561d14cf62b124c81516eab5d606df07391669a97de47d28689a0423b
+
+0 insert example                    # into drive 8; "0 insert example 9" would be drive 9
+
+# LOAD"$",8 and RETURN, when the C64 has started
+150 press L
+153 release L
+156 press O
+159 release O
+162 press A
+165 release A
+168 press D
+171 release D
+174 press LSHIFT 2
+177 release LSHIFT 2
+180 press LSHIFT 4
+183 release LSHIFT 4
+186 press LSHIFT 2
+189 release LSHIFT 2
+192 press ,
+195 release ,
+198 press 8
+201 release 8
+204 press RETURN
+207 release RETURN
+
+# LIST and RETURN, when the directory is loaded
+460 press L
+463 release L
+466 press I
+469 release I
+472 press S
+475 release S
+478 press T
+481 release T
+484 press RETURN
+487 release RETURN
+
+520 end

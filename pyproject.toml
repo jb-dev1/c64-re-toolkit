@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "c64re"
+version = "0.1.0"
+description = "Tools for reverse-engineering Commodore 64 games: G64 disks, 6502 code, the VICE emulator, the screen"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = []
+classifiers = [
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.12",
+]
+
+[tool.setuptools]
+packages = ["c64re"]
+
+[tool.setuptools.package-data]
+c64re = ["shorttick.c"]

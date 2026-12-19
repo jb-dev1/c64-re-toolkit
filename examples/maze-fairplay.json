@@ -1,0 +1,11 @@
+{"game": "the made-up maze of maze.py",
+ "model": "ntsc",
+ "disks": {"maze": {}},
+ "start_disk": "maze",
+ "screen": {"font": {"rom": "chargen"}, "x": 32, "y": 23, "columns": 40, "rows": 25, "paper": 6},
+ "facts": [{"name": "room", "shown": "^{value} ", "rule": "while shown", "looks": 2,
+            "note": "the room's number is the first character of the screen; what it carries is never shown, so it is no fact"}],
+ "truth": [{"name": "room", "read": "cf00"}, {"name": "carried", "read": "cf01"}, {"name": "door", "read": "cf02"}],
+ "every": 500,
+ "checks": [{"truth": "door", "most": 1}],
+ "limits": {"wait": 3000, "frames": 50000, "seconds": 600}}

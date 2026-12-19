@@ -1,0 +1,9 @@
+{"clues": [
+   {"id": "store", "pattern": "^1 ", "note": "the store's number, on the screen"},
+   {"id": "hall", "pattern": "^0 "},
+   {"id": "vault", "pattern": "^2 "}],
+ "needs": [
+   {"step": 2, "action": "take", "clues": ["store"]},
+   {"step": 4, "action": "unlock", "clues": ["hall"]},
+   {"step": 6, "action": "take", "clues": ["vault"]}],
+ "free": ["walk"]}

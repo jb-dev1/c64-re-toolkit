@@ -1,0 +1,13 @@
+# Notes for "python3 -m c64re.disasm ... --notes FILE". One note on each line: a word, an address, and what the word needs.
+# All addresses are hexadecimal. A line that starts with # is skipped. This program is made up.
+
+entry   c000            # a starting point of the code
+inline  c020 zero       # the routine at $c020 reads the bytes after each call to it, up to and including the first 0
+# inline  c040 2        # this one would read 2 bytes
+# inline  c060 stop     # this one would not come back to its caller
+# code    c0a0-c0bf     # all of this is code, also if nothing leads to it
+
+label   c000 start
+label   c020 print_text
+label   d020 border
+comment c002 the colour of the border

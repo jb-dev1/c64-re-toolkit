@@ -1,0 +1,7 @@
+# What you know about the sectors of a disk, for "python3 -m c64re.disksearch map IMAGE --known FILE". This one is made up.
+# On each line: one or more places, with commas and no spaces between them, and then what is there.
+# 20/5-21/3 is every sector from 20/5 to the end of track 20, and then 21/0 to 21/3.
+
+1/0-1/20       title picture
+2/0            level table
+20/5-21/3,22/0 music

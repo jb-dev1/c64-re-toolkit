@@ -1,0 +1,9 @@
+{"clues": [
+   {"id": "door code", "text": "the code is 4711", "source": {"file": "texts.json", "path": "signs/1"}},
+   {"id": "password", "pattern": "(?i)pass ?word: [a-z]+"},
+   {"id": "keep out", "text": "keep out", "source": {"file": "texts.json", "path": "signs/0"}}],
+ "needs": [
+   {"action": "open door", "clues": ["door code"], "note": "the code is not written anywhere else"},
+   {"step": 4, "action": "log in", "clues": ["door code", "password"], "used_at": "enter password"},
+   {"action": "swim", "clues": ["keep out"]}],
+ "free": ["walk", "talk"]}

@@ -1,0 +1,4 @@
+{"step": 1, "action": "walk", "frame": 200}
+{"step": 2, "action": "open door", "frame": 350}
+{"step": 3, "action": "talk", "frame": 600}
+{"step": 4, "action": "log in", "frame": 880, "end": 1100}
